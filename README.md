@@ -5,9 +5,9 @@ Product Owner / Business Analyst focused on GRC, risk, and security operations �
 
 
 ## What I do
-- **Governance, Risk & Compliance** — risk assessments, control frameworks, vendor & third-party risk, AI governance, cloud security risk, business continuity & disaster recovery, audit readiness (ISO 27001, NIST CSF 2.0, EU AI Act)
+- **Governance, Risk & Compliance** — risk assessments, control frameworks, vendor & third-party risk, AI governance, cloud security risk, business continuity & disaster recovery, audit readiness (SOC 2, ISO 27001, NIST CSF 2.0, EU AI Act)
 - **Security Operations** — SOC workflows, Splunk, log analysis, incident response
-- **Product & Program** — 12 years of product management, SAFe, Agile delivery
+- **Product Management** — 12 years of product management, SAFe, Agile delivery; frameworks, prioritization, roadmapping, metrics, and AI-era product practices
 
 
 ## Certifications
