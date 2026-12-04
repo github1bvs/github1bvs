@@ -27,6 +27,7 @@ PMP · CISM · CRISC · CISA · ISO/IEC 27001:2022 Lead Auditor · CCSK · AZ-90
 - [SOC 2 Compliance Framework](https://github.com/github1bvs/SOC-2-Compliance-Framework) — SOC 2 Trust Services Criteria controls, evidence collection, and audit readiness
 - [Product Management Recommendations](https://github.com/github1bvs/Product-Management-Recommendations) — recommended frameworks, prioritization methods, tools, metrics, and AI-era practices
 - [Product Roadmapping](https://github.com/github1bvs/Product-Roadmapping) — outcome-based roadmaps, themes, prioritization, and stakeholder alignment
+- [FedRAMP Risk Management](https://github.com/github1bvs/FedRAMP-Risk-Management) — FedRAMP authorization, NIST SP 800-53 controls, continuous monitoring, and audit readiness
 
 
 ## Connect
