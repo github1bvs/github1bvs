@@ -28,6 +28,7 @@ PMP · CISM · CRISC · CISA · ISO/IEC 27001:2022 Lead Auditor · CCSK · AZ-90
 - [Product Management Recommendations](https://github.com/github1bvs/Product-Management-Recommendations) — recommended frameworks, prioritization methods, tools, metrics, and AI-era practices
 - [Product Roadmapping](https://github.com/github1bvs/Product-Roadmapping) — outcome-based roadmaps, themes, prioritization, and stakeholder alignment
 - [FedRAMP Risk Management](https://github.com/github1bvs/FedRAMP-Risk-Management) — FedRAMP authorization, NIST SP 800-53 controls, continuous monitoring, and audit readiness
+- [Prioritization Frameworks](https://github.com/github1bvs/Prioritization-Frameworks) — RICE, MoSCoW, Kano, and WSJF prioritization frameworks with scoring and worked examples
 
 
 ## Connect
