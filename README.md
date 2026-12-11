@@ -16,7 +16,7 @@ PMP · CISM · CRISC · CISA · ISO/IEC 27001:2022 Lead Auditor · CCSK · AZ-90
 
 ## Featured work
 - [Risk Assessment and Mitigation Plan](https://github.com/github1bvs/Risk-Assessment-and-Mitigation-Plan) — ISO 27001 / NIST-aligned risk assessment framework
-- [Vendor Risk Management](https://github.com/github1bvs/Vendor-Risk-management) — vendor onboarding, due diligence, and risk scoring
+- [Vendor Risk Management](https://github.com/github1bvs/Vendor-Risk-Management) — vendor onboarding, due diligence, and risk scoring
 - [SOC Challenge](https://github.com/github1bvs/Security-Operations-Center-SOC-Challenge) — hands-on SOC challenges: log analysis, Wireshark, Splunk, phishing, EDR
 - [Splunk Projects for Beginners](https://github.com/github1bvs/Splunk-Projects-For-Beginners) — beginner Splunk projects
 - [Third-Party Risk Management](https://github.com/github1bvs/Third-Party-Risk-Management) — vendor onboarding, due diligence, risk scoring, and continuous monitoring
@@ -29,6 +29,7 @@ PMP · CISM · CRISC · CISA · ISO/IEC 27001:2022 Lead Auditor · CCSK · AZ-90
 - [Product Roadmapping](https://github.com/github1bvs/Product-Roadmapping) — outcome-based roadmaps, themes, prioritization, and stakeholder alignment
 - [FedRAMP Risk Management](https://github.com/github1bvs/FedRAMP-Risk-Management) — FedRAMP authorization, NIST SP 800-53 controls, continuous monitoring, and audit readiness
 - [Prioritization Frameworks](https://github.com/github1bvs/Prioritization-Frameworks) — RICE, MoSCoW, Kano, and WSJF prioritization frameworks with scoring and worked examples
+- [Privacy Risk Assessment](https://github.com/github1bvs/Privacy-Risk-Assessment) — GDPR and CCPA privacy risk assessment, data mapping, and privacy controls
 
 
 ## Connect
