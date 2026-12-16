@@ -30,7 +30,7 @@ PMP · CISM · CRISC · CISA · ISO/IEC 27001:2022 Lead Auditor · CCSK · AZ-90
 - [FedRAMP Risk Management](https://github.com/github1bvs/FedRAMP-Risk-Management) — FedRAMP authorization, NIST SP 800-53 controls, continuous monitoring, and audit readiness
 - [Prioritization Frameworks](https://github.com/github1bvs/Prioritization-Frameworks) — RICE, MoSCoW, Kano, and WSJF prioritization frameworks with scoring and worked examples
 - [Privacy Risk Assessment](https://github.com/github1bvs/Privacy-Risk-Assessment) — GDPR and CCPA privacy risk assessment, data mapping, and privacy controls
-
+- [Product Discovery](https://github.com/github1bvs/Product-Discovery) — customer interviews, opportunity mapping, and assumption testing
 
 ## Connect
 - LinkedIn: https://www.linkedin.com/in/venkatswab/
