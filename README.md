@@ -15,6 +15,7 @@ PMP · CISM · CRISC · CISA · ISO/IEC 27001:2022 Lead Auditor · CCSK · AZ-90
 
 
 ## Featured work
+- [Product Metrics and Analytics](https://github.com/github1bvs/Product-Metrics-and-Analytics) — North Star metrics, funnels, retention, experimentation, and dashboards that drive product decisions
 - [IT Audit and Controls](https://github.com/github1bvs/IT-Audit-and-Controls) — COBIT-based IT audit and controls framework, control testing, and remediation tracking
 - [Product Discovery](https://github.com/github1bvs/Product-Discovery) — customer interviews, opportunity mapping, and assumption testing
 - [Privacy Risk Assessment](https://github.com/github1bvs/Privacy-Risk-Assessment) — GDPR and CCPA privacy risk assessment, data mapping, and privacy controls
