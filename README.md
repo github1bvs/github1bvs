@@ -15,6 +15,7 @@ PMP · CISM · CRISC · CISA · ISO/IEC 27001:2022 Lead Auditor · CCSK · AZ-90
 
 
 ## Featured work
+- [Incident Response Plan](https://github.com/github1bvs/Incident-Response-Plan) — incident preparation, detection, containment, eradication, recovery, and lessons learned
 - [Product Metrics and Analytics](https://github.com/github1bvs/Product-Metrics-and-Analytics) — North Star metrics, funnels, retention, experimentation, and dashboards that drive product decisions
 - [IT Audit and Controls](https://github.com/github1bvs/IT-Audit-and-Controls) — COBIT-based IT audit and controls framework, control testing, and remediation tracking
 - [Product Discovery](https://github.com/github1bvs/Product-Discovery) — customer interviews, opportunity mapping, and assumption testing
